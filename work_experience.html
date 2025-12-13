@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WORK EXPERIENCE - Nor Asnida Hussin CV</title> 
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+
+    <div class="stars"></div>  
+    
+    <h1>NOR ASNIDA HUSSIN</h1>
+    <nav>
+        <a href="index.html">HOME</a> |
+        <a href="education.html">EDUCATION</a> |
+        <a href="skill.html">SKILL</a> |
+        <a href="achievement.html">ACHIEVEMENT</a> |
+        <a href="work_experience.html">WORK EXPERIENCE</a>
+    </nav>
+    <hr>
+
+    <section>
+        <h2>Professional Experience (Over 20 Years)</h2>
+
+        <h3>A Career Shaped by Dedication, Growth and Global Service</h3>
+        <p>My professional journey spans more than two decades across administrative, financial, human resource, and international service roles. Among these milestones, my nearly five-year posting at the Education and Training Advisory Office (PPL) in Frankfurt stands out as one of the most defining chapters of my career. The photo below captures a symbolic moment during my overseas assignment, highlighting Malaysia’s presence at the HAT 64 building and reflecting the dedication, responsibility and pride I carried throughout my service abroad. From leading operations in Frankfurt to contributing to national development through my roles in Malaysia, my career reflects a consistent commitment to integrity, excellence and public service.</p>
+        <img src="hat.png" alt="Symbolic image of a government or diplomatic building" style="width: 300px; height: auto; border-radius: 8px;">
+
+
+        <h3>Senior Executive Officer, Ministry of Entrepreneur Development and Cooperatives (KUSKOP)</h3>
+        <p><em>March 2023 to September 2025 (2 years 7 months)</em></p>
+        <ul>
+            <li>Managed all human resource administration, budgeting, procurement, asset management, staff performance and annual events, ensuring smooth operations and strict compliance with government procedures and efficient utilization of public resources.</li>
+        </ul>
+
+        <h3>Vice Consul, Education and Training Advisory Office (PPL), Frankfurt, Germany</h3>
+        <p><em>July 2018 to February 2023 (4 years 8 months)</em></p>
+        <ul>
+            <li>Managed all administrative, HR, and financial operations, including budgets and students welfare.</li>
+            <li>Coordinated official functions with the Malaysia Consulate, Embassy and local stakeholders to ensure operational continuity and regulatory compliance during the overseas diplomatic posting.</li>
+        </ul>
+
+        <h3>Executive Officer, Public Service Department (JPA)</h3>
+        <p><em>March 2010 to June 2018 (8 years 4 months)</em></p>
+        <ul>
+            <li>Oversaw the accurate processing of scholarship loan repayments and compensation for JPA-sponsored students within the Loan Repayment and Compensation Management Unit.</li>
+            <li>Ensured precise financial data verification and efficient case resolution in strict compliance with public financial management standards.</li>
+        </ul>
+        
+        
+        <h3>Data Management Assistant, Bank Mualamat Malaysia Berhad (BMMB)</h3>
+        <p><em>January 2009 to February 2010 (1 year 2 months)</em></p>
+        <ul>
+            <li>Ensured strict adherence to Bank Negara Malaysia (BNM) regulatory compliance by validating and scrubbing banking data within TRITON and MIBS systems.</li>
+            <li>Supported branch operations and prepared essential reports and user guidelines to enhance overall data management and banking operations.</li>
+        </ul>
+
+        <h3>Finance Assistant to Managing Director, Mruz Corporation Sdn. Bhd.</h3>
+        <p><em>January 2008 to December 2008 (1 year)</em></p>
+        <ul>
+            <li>Managed both personal and corporate financial administration for the Managing Director, including cash flow monitoring, account reconciliation and budgeting support.</li>
+            <li>Also provided essential HR administrative support (e.g., leave tracking) to ensure efficient financial management.</li>
+        </ul>
+
+
+        <h3>The Journey of a Professional: Commitment to Continuous Learning</h3>
+        <p>To conclude my professional journey, here is a brief reflection on the mindset that has guided me through 20+ years of growth and achievement.</p>
+        <video width="560" height="315" controls>
+          <source src="experience.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+    </section>
+
+    <hr>
+    <footer>
+        <p>
+            Check out my blog: <a href="https://asnidachronicle.blogspot.com/" target="_blank">Asnida's Chronicle</a> | 
+            Learn more about my studies: <a href="https://www.ukm.my/portalukm/" target="_blank">Universiti Kebangsaan Malaysia (UKM)</a>
+        </p>
+    </footer>
+
+    <script>
+    function createStar() {
+        const star = document.createElement("div");
+        star.classList.add("star");
+
+        const size = Math.random() * 3 + 1; 
+        const duration = Math.random() * 3 + 2;
+
+        star.style.width = size + "px";
+        star.style.height = size + "px";
+        star.style.left = Math.random() * 100 + "%";
+        star.style.animationDuration = duration + "s";
+
+        document.querySelector(".stars").appendChild(star);
+
+        setTimeout(() => {
+            star.remove();
+        }, duration * 1000);
+    }
+
+    setInterval(createStar, 150);
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SKILL - Nor Asnida Hussin CV</title>
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+
+    <div class="stars"></div>  
+    
+    <h1>NOR ASNIDA HUSSIN</h1>
+    <nav>
+        <a href="index.html">HOME</a> |
+        <a href="education.html">EDUCATION</a> |
+        <a href="skill.html">SKILL</a> |
+        <a href="achievement.html">ACHIEVEMENT</a> |
+        <a href="work_experience.html">WORK EXPERIENCE</a>
+    </nav>
+    <hr>
+
+    <section>
+        <h2>Key Professional Skills</h2>
+
+        <h3>Cross-Cultural Coordination & Stakeholder Relations</h3>
+        <p>A non-formal discussion with representatives from the Carl Duisberg Training Center in Cologne, demonstrating the importance of building trust, fostering collaboration, and communicating across cultures to support Malaysian students abroad.</p>
+        <img src="frankfurt_meeting.png" alt="Symbolic image of Frankfurt or Global Cooperation" style="width: 300px; height: auto; border-radius: 8px;">
+
+
+        <h3>Core Administration and Management Skills</h3>
+        <ul>
+            <li>Public Sector Governance and Administrative Support </li>
+            <li>Financial and Administrative Management </li>
+            <li>Human Resource Administration and Coordination </li>
+            <li>International Exposure and Cross-Cultural Coordination </li>
+        </ul>
+
+        <h3>Software Proficiency</h3>
+        <ul>
+            <li>Microsoft Office Proficiency </li>
+            <li>HRMIS System </li>
+        </ul>
+
+
+        <h3>Languages</h3>
+        <table border="1">
+            <tr>
+                <th>Language</th>
+                <th>Proficiency</th>
+            </tr>
+            <tr>
+                <td>Malay</td>
+                <td>Native </td>
+            </tr>
+            <tr>
+                <td>English</td>
+                <td>Advance </td>
+            </tr>
+        </table>
+<h3>Attitude, Resilience and a Growth Mindset</h3>
+        <p>This short clip highlights a motivational perspective on the power of attitude and perseverance with qualities that strengthen leadership, enhance cross-cultural collaboration and support effective problem-solving in professional environments.</p>
+        <video width="560" height="315" controls>
+          <source src="skills quotes.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+    </section>
+
+    <hr>
+    <footer>
+        <p>
+            Check out my blog: <a href="https://asnidachronicle.blogspot.com/" target="_blank">Asnida's Chronicle</a> | 
+            Learn more about my studies: <a href="https://www.ukm.my/portalukm/" target="_blank">Universiti Kebangsaan Malaysia (UKM)</a>
+        </p>
+    </footer>
+
+    <script>
+    function createStar() {
+        const star = document.createElement("div");
+        star.classList.add("star");
+
+        const size = Math.random() * 3 + 1; 
+        const duration = Math.random() * 3 + 2;
+
+        star.style.width = size + "px";
+        star.style.height = size + "px";
+        star.style.left = Math.random() * 100 + "%";
+        star.style.animationDuration = duration + "s";
+
+        document.querySelector(".stars").appendChild(star);
+
+        setTimeout(() => {
+            star.remove();
+        }, duration * 1000);
+    }
+
+    setInterval(createStar, 150);
+    </script>
+
+</body>
+</html>

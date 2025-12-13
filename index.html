@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOME - Nor Asnida Hussin CV</title>
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+    
+    <div class="stars"></div>  
+    
+    <h1>NOR ASNIDA HUSSIN</h1>
+    <nav>
+        <a href="index.html">HOME</a> |
+        <a href="education.html">EDUCATION</a> |
+        <a href="skill.html">SKILL</a> |
+        <a href="achievement.html">ACHIEVEMENT</a> |
+        <a href="work_experience.html">WORK EXPERIENCE</a>
+    </nav>
+    <hr>
+
+    <section>
+        <h2>Welcome to My Professional Profile</h2>
+        
+                <img src="photo_asnida.png" alt="Profile Picture of Nor Asnida Hussin" style="width:200px; height:auto; border-radius: 50%;">
+
+        <h3>Executive Summary</h3>
+        <p>
+            Dedicated public sector support officer with over 20 years of experience in administrative management, finance, and human resource operations across government, banking, and overseas diplomatic environments. I am committed to organizational excellence and delivering meaningful public value.
+        </p>
+        <p>
+            I am currently strengthening my professional foundation by pursuing a Bachelor of Business Administration (BBA) at UKM under a full sponsorship and government-approved study leave.
+        </p>
+        <p>
+            One of the most impactful milestones in my career was serving at the Pejabat Penasihat Pendidikan dan Latihan (PPL) in Frankfurt, Germany, where I managed financial and administrative operations, supported the welfare of Malaysian students, and assisted in coordinating official events with the Malaysian Consulate and Embassy. Working in an international setting enhanced my ability to communicate across cultures, manage challenges professionally, and lead with empathy and confidence.
+        </p>
+        <p>My long-term goal is to advance into a professional role within the public sector, contributing to improved governance, effective administration, and positive public service delivery.
+        </p>
+
+        <h3>Contact Information</h3>
+        <ul>
+            <li><strong>Email:</strong> <a href="mailto:asnida.hussin@gmail.com">asnida.hussin@gmail.com</a></li>
+            <li><strong>Phone:</strong> 012-2513473</li>
+            <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/nor-asnida-binti-hussin-01a105390" target="_blank">View Profile</a></li>
+            <li><strong>Resume:</strong> <a href="Resume.pdf" target="_blank">Download PDF Resume</a>
+        </ul>
+
+<h3>Video Resume</h3>
+        <p>A brief overview of my professional journey.</p>
+        <video width="560" height="315" controls>
+          <source src="myvideoresume.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+    </section>
+
+    <hr>
+    <footer>
+        <p>
+            Check out my blog: <a href="https://asnidachronicle.blogspot.com/" target="_blank">Asnida's Chronicle</a> | 
+            Learn more about my studies: <a href="https://www.ukm.my/portalukm/" target="_blank">Universiti Kebangsaan Malaysia (UKM)</a>
+        </p>
+    </footer>
+
+    <script>
+    function createStar() {
+        const star = document.createElement("div");
+        star.classList.add("star");
+
+        const size = Math.random() * 3 + 1; 
+        const duration = Math.random() * 3 + 2;
+
+        star.style.width = size + "px";
+        star.style.height = size + "px";
+        star.style.left = Math.random() * 100 + "%";
+        star.style.animationDuration = duration + "s";
+
+        document.querySelector(".stars").appendChild(star);
+
+        setTimeout(() => {
+            star.remove();
+        }, duration * 1000);
+    }
+
+    setInterval(createStar, 150);
+    </script>
+
+</body>
+</html>

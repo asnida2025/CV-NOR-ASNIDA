@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EDUCATION - Nor Asnida Hussin CV</title>
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+    
+    <div class="stars"></div>  
+    
+    <h1>NOR ASNIDA HUSSIN</h1>
+    <nav>
+        <a href="index.html">HOME</a> |
+        <a href="education.html">EDUCATION</a> |
+        <a href="skill.html">SKILL</a> |
+        <a href="achievement.html">ACHIEVEMENT</a> |
+        <a href="work_experience.html">WORK EXPERIENCE</a>
+    </nav>
+    <hr>
+
+    <section>
+        <h2>Educational Background</h2>
+
+        <h3>Academic Environment</h3>
+        <p>A visual representation of the academic institution where studies are being pursued.</p>
+        <img src="fep.png" alt="fep_pic" style="width: 250px; height: auto; border-radius: 8px;">
+
+
+        <h3>Bachelor of Business Administration (BBA) (Honours)</h3>
+        <p>
+            <strong>Institution:</strong> Universiti Kebangsaan Malaysia (UKM) <br>
+            <strong>Expected Year of Graduation:</strong> 2028
+        </p>
+
+        <h3>Diploma in Business Studies (Management)</h3>
+        <p>
+            <strong>Institution:</strong> Politeknik Sultan Salahuddin Abdul Aziz Shah <br>
+            <strong>Year of Graduation:</strong> 2007
+        </p>
+        
+<h3>Advancing My Knowledge Through Lifelong Learning</h3>
+        <p>This short video highlights the value of lifelong learning.It reflects my commitment to continuous self-development as I pursue my BBA at UKM to strengthen my managerial and strategic capabilities in the public sector.</p>
+        <video width="560" height="315" controls>
+          <source src="never stops learning quotes.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+    </section>
+
+    <hr>
+    <footer>
+        <p>
+            Check out my blog: <a href="https://asnidachronicle.blogspot.com/" target="_blank">Asnida's Chronicle</a> | 
+            Learn more about my studies: <a href="https://www.ukm.my/portalukm/" target="_blank">Universiti Kebangsaan Malaysia (UKM)</a>
+        </p>
+    </footer>
+    
+    <script>
+    function createStar() {
+        const star = document.createElement("div");
+        star.classList.add("star");
+
+        const size = Math.random() * 3 + 1; 
+        const duration = Math.random() * 3 + 2;
+
+        star.style.width = size + "px";
+        star.style.height = size + "px";
+        star.style.left = Math.random() * 100 + "%";
+        star.style.animationDuration = duration + "s";
+
+        document.querySelector(".stars").appendChild(star);
+
+        setTimeout(() => {
+            star.remove();
+        }, duration * 1000);
+    }
+
+    setInterval(createStar, 150);
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,212 @@
+/* ================================================= */
+/* 1. GENERAL & STRUCTURE STYLING */
+/* ================================================= */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #150011; /* Dark pink/maroon background */ 
+    color: #1a0012; /* Setting default text color to black/dark for contrast on white sections */
+    line-height: 1.6;
+    overflow-x: hidden; /* Prevent horizontal scrollbar from animation */
+}
+
+/* Add justification to main text blocks (Paragraphs and List Items) */
+p, li {
+    text-align: justify; 
+}
+
+
+/* Container for content and centering */
+section, h1 {
+    width: 85%;
+    max-width: 1000px;
+    margin: 20px auto; /* Centers the content */
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    /* BEAUTIFUL BORDER: Added a double shadow/border effect */
+    box-shadow: 
+        0 4px 8px rgba(0, 0, 0, 0.2),
+        0 0 0 5px #f0b7ee; /* Lighter pink outer border */
+}
+
+/* Headings and Typography */
+h1 {
+    text-align: center;
+    color: #1b0012; /* FIX: Dark maroon color for the header text */
+    padding-bottom: 0;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #1b0012; /* Dark maroon/black */
+    border-bottom: 2px solid #b4028a; /* Darker pink line */
+    padding-bottom: 5px;
+}
+
+h3 {
+    color: #b4028a; /* Bright pink */
+    margin-top: 25px;
+    /* ALIGNED BORDER: Added a border line only below the h3 */
+    padding-bottom: 3px;
+    border-bottom: 1px dashed #f0b7ee;
+}
+
+/* ================================================= */
+/* 2. NAVIGATION & INTERACTIVITY */
+/* ================================================= */
+
+/* Navigation Styling */
+nav {
+    text-align: center;
+    background-color: #f0b7ee;
+    padding: 10px 0;
+    margin: 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    /* ALIGNED BORDER: Bottom border for definition */
+    border-bottom: 3px solid #b4028a; 
+}
+
+nav a {
+    color: #1b0012; /* Dark text for contrast on light nav bar */
+    text-decoration: none;
+    padding: 10px 15px;
+    margin: 0 5px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    font-weight: bold;
+}
+
+/* INTERACTIVITY: Hover effect on navigation links */
+nav a:hover {
+    background-color: #b4028a; /* Changes color when mouse hovers over it */
+    color: white; /* Text turns white */
+    border-radius: 4px;
+}
+
+/* Footer Styling and External Links */
+footer {
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+    background-color: #1b0012; /* Dark color for visibility */
+    color: #f0b7ee; /* Light text */
+}
+
+/* FIX: Ensure paragraph content is centered and remove margins */
+footer p {
+    text-align: center;
+    margin: 0; 
+    padding: 0;
+}
+
+footer a {
+    color: #efa3cb; /* Light link color */
+    text-decoration: none;
+    transition: text-decoration 0.3s ease;
+}
+
+/* INTERACTIVITY: Hover effect on footer links */
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Image styling (for the profile picture) */
+img {
+    display: block; 
+    margin: 0 auto 20px auto;
+    border: 5px solid #efa3cb; 
+    border-radius: 50%; /* Keeps the image circular */
+    transition: transform 0.3s ease;
+}
+
+/* INTERACTIVITY: Hover effect on image */
+img:hover {
+    transform: scale(1.05); /* Slightly enlarges the image on hover */
+}
+
+/* ================================================= */
+/* 3. BEAUTIFUL TABLE STYLING */
+/* ================================================= */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+}
+
+th {
+    background-color: #b4028a; /* Dark pink header */
+    color: white;
+    padding: 12px;
+    text-align: left; /* Keep header text left aligned */
+    border: 1px solid #1b0012;
+}
+
+td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left; /* Keep table cell content left aligned for clarity */
+    /* INTERACTIVITY: Subtle stripe effect for readability */
+    background-color: #fcfcfc; 
+    transition: background-color 0.3s ease;
+}
+
+/* INTERACTIVITY: Row hover effect */
+tr:nth-child(even) td {
+    background-color: #ffe8fb; /* Light pink background for even rows */
+}
+
+tr:hover td {
+    background-color: #f7d2f4; /* Highlights row on hover */
+}
+
+/* ================================================= */
+/* 4. FALLING STARS ANIMATION (JavaScript driven) */
+/* ================================================= */
+
+.stars {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none; /* Allows clicks to pass through */
+    z-index: -1; /* Puts stars behind content */
+}
+
+.star {
+    position: absolute;
+    background-color: white;
+    box-shadow: 0 0 5px #fff, 0 0 10px #ff69b4; /* Glow effect */
+    border-radius: 50%;
+    opacity: 0;
+    /* Define the falling animation */
+    animation: fall linear forwards;
+}
+
+/* Keyframe definition for the falling movement */
+@keyframes fall {
+    0% {
+        transform: translateY(-10vh) translateX(0);
+        opacity: 0.8;
+    } /* FIX: This brace was missing in your last code */
+    100% {
+        transform: translateY(100vh) translateX(10vw);
+        opacity: 0;
+    }
+}
+
+/* Media Query remains the same */
+@media (max-width: 600px) {
+    nav a {
+        display: block;
+        margin: 5px 0;
+    }
+    section, h1 {
+        width: 95%;
+        padding: 10px;
+    }
+}

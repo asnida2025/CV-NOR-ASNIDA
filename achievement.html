@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACHIEVEMENT - Nor Asnida Hussin CV</title> 
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+
+    <div class="stars"></div>  
+    
+    <h1>NOR ASNIDA HUSSIN</h1>
+    <nav>
+        <a href="index.html">HOME</a> |
+        <a href="education.html">EDUCATION</a> |
+        <a href="skill.html">SKILL</a> |
+        <a href="achievement.html">ACHIEVEMENT</a> |
+        <a href="work_experience.html">WORK EXPERIENCE</a>
+    </nav>
+    <hr>
+
+    <section>
+        <h2>Awards and Recognition</h2>
+
+        <h3>Academic Achievements</h3>
+        <ul>
+            <li>Anugerah Ketua Jabatan (Final Semester) - Awarded during Diploma in Business Studies (Management) </li>
+        </ul>
+
+<img src="akj.png" alt="Symbolic image of an award or excellence" style="width: 250px; height: auto; border-radius: 8px;">
+
+        <h3>Professional Achievements</h3>
+        <ul>
+            <li>Anugerah Perkhidmatan Cemerlang (2016) </li>
+        </ul>
+        
+     
+        <h3>The Value of Recognition</h3>
+        <p>
+            These awards represent my commitment to excellence in both academic and professional environments. The recognition received serves as a strong motivation to continue pursuing high standards of performance, particularly within the challenging and rewarding public sector landscape. I believe that dedication and compliance are the keys to successful administrative and financial management.
+        </p>
+
+        <h3>Perseverance in Motion: From Early Achievement to My BBA Journey</h3>
+        <p>Watch this motivational reflection on resilience and personal growth. Its an expression of the same determination that earned me the Anugerah Ketua Jabatan (AKJ) during my Diploma in 2007 and the drive that now fuels my pursuit of excellence in my Bachelor of Business Administration (BBA).</p>
+        <video width="560" height="315" controls>
+          <source src="i've made it quotes.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+    </section>
+
+    <hr>
+    <footer>
+        <p>
+            Check out my blog: <a href="https://asnidachronicle.blogspot.com/" target="_blank">Asnida's Chronicle</a> | 
+            Learn more about my studies: <a href="https://www.ukm.my/portalukm/" target="_blank">Universiti Kebangsaan Malaysia (UKM)</a>
+        </p>
+    </footer>
+
+    <script>
+    function createStar() {
+        const star = document.createElement("div");
+        star.classList.add("star");
+
+        const size = Math.random() * 3 + 1; 
+        const duration = Math.random() * 3 + 2;
+
+        star.style.width = size + "px";
+        star.style.height = size + "px";
+        star.style.left = Math.random() * 100 + "%";
+        star.style.animationDuration = duration + "s";
+
+        document.querySelector(".stars").appendChild(star);
+
+        setTimeout(() => {
+            star.remove();
+        }, duration * 1000);
+    }
+
+    setInterval(createStar, 150);
+    </script>
+
+</body>
+</html>
